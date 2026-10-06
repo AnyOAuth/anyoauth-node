@@ -1,0 +1,26 @@
+{
+  "target": "node",
+  "version": "0.1.0",
+  "tag": "v0.1.0",
+  "repository": "https://github.com/AnyOAuth/anyoauth-node",
+  "release": "https://github.com/AnyOAuth/anyoauth-node/releases/tag/v0.1.0",
+  "schemaSha256": "1b99cb23da24b2aa0af33d45aadf907de460185671bc29fa61402450e390d6a2",
+  "sourceCommit": "c44e7460cbebe26a6baa00bc6c4ee2f48d69e907",
+  "files": {
+    ".github/workflows/verify.yml": "2a5dcc038427c28e750358d464bf6413b7670229c658e3b23fdd1076bff89c63",
+    ".gitignore": "108d2b818b63d1f2ffaefee13455961edf1544f49ccf847396de3e85eb5ad724",
+    "LICENSE": "4c2de8ffb6dc3218664d77c0012dc6061465b90558904b2fe6b6e0a8a6c7c32f",
+    "README.md": "072f1a5d1af2abb03ac543517638dcb6652d45a15541865eb1b51cc9cfa6ebee",
+    "contract.json": "6002e0c747ae7bb89a122973b758523f74bbb122d6f6d8f1f2ccd7d68b0e1406",
+    "index.d.ts": "9ab48def6dd42a32ca39545000742e5ad16f82d53f20eb22e441b2171aad216c",
+    "index.js": "1069f8e6e47e6e5873b477b362ff4e887ae1619da70f887a724ca4e159ff4e94",
+    "package.json": "de48dffe25a61ce0e32e000f1188767139579c21c3d346c520bf3e9a098cd827",
+    "provenance.json": "d0e101e2369b54b40fe68ad79b0023d55ea2f18759b1fe50e487be5c9f849aa3",
+    "schema.json": "89c583ba0c3f054c420862fd13ac711e66e8cda126f757d9f1ebc1f02bb3f08a",
+    "test/check.mjs": "e835ce4e0d02c5259a5acf3263ac022cefb3691295df8e9e20abae669a225ff4",
+    "test/conformance.mjs": "031ca45abce638ec4043e3850dd93259bda75728f8817a9692ace86a75d89031",
+    "test/models.mjs": "13304ea1d5074912083940802a93252daa4f14ba046f39ebf8999aeb1c4cbb3a",
+    "tsconfig.json": "b0774cdaa3787a22066ba4c35cd002d733edd3f98f270a8611fa93d2d445dcef",
+    "verify.mjs": "6f5eff1eeabc1d62b20d6204af877a67bbf9e5d2cacae9d058d9cd3c580bd477"
+  }
+}
