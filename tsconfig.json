@@ -12,6 +12,8 @@
     "noEmit": true
   },
   "files": [
-    "index.d.ts"
+    "index.d.ts",
+    "auth.d.ts",
+    "express.d.ts"
   ]
 }
